@@ -1,0 +1,62 @@
+<!-- <!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+    <style>
+  
+  </style>
+  </head>
+
+  <body>
+
+    <header>
+
+    </header>
+
+    <main>
+      Задача 18. Користувач може змінювати колір фону, що вибирає користувач з використанням <input type="color">. Зберігати цей колір і відновлювати при наступному відкритті. Також зберігати і відображати кількість змін протягом одного сеансу.
+
+      <input type="color" id="colorPicker">
+      <p>Кількість змін: <span id="counter">0</span></p>
+
+      <script>
+    
+    const colorPicker = document.getElementById('colorPicker')
+    const counter = document.getElementById('counter')
+
+
+    const savedColor = localStorage.getItem('bgColor')
+    if (savedColor) {
+        document.body.style.backgroundColor = savedColor
+        colorPicker.value = savedColor
+    }
+
+    let changesCount = sessionStorage.getItem('changesCount') || 0
+    counter.textContent = changesCount;
+
+    colorPicker.addEventListener('input', () => {
+        const color = colorPicker.value
+
+        document.body.style.backgroundColor = color
+        localStorage.setItem('bgColor', color)
+
+        changesCount++;
+        counter.textContent = changesCount
+
+        sessionStorage.setItem('changesCount', changesCount)
+    });
+       
+
+      </script>
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+  </body>
+</html> -->

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+  </head>
+  <body>
+    <header>
+
+    </header>
+    <main>
+
+      <script>
+
+        // Задача 1. Дано масив рядків. Вивести ті, у яких є цифри (використати метод test та регулярні вирази).
+
+        // let someArray = [1, 3, 'Hello', '-', 0, 'Cool']
+
+        // let regExp = /\d/
+
+        // for (let item of someArray) {
+        //     if (regExp.test(String(item))) {
+        //         document.write(`${item} <br>`)
+        //     }
+        // }
+
+
+        // ================================================================
+
+        // Задача 2. Дано масив рядків. Вивести ті, у яких немає цифр.
+
+        // let someArray = [1, 3, 'Hello', '-', 0, 'Cool']
+
+        // let result = someArray.filter(
+        //     item => typeof item === 'string' && !/\d/.test(item)
+        // )
+
+        // document.write(`${result}`)
+
+        // ================================================================
+
+
+        // Задача 3. Дано масив рядків. Вивести ті, у яких є голосні літери.
+
+        // let someArray = ['Hello', 'Sky', 'Fly', 'Cool', 'Rhythm']
+
+        // let result = someArray.filter(
+        //   item => /[aeiou]/i.test(item)
+        // )
+
+        // document.write(result)
+
+        // ================================================================
+
+        // Задача 4. Дано масив рядків. Вивести ті, у яких немає голосних літер.
+
+
+        // let someArray = ['Hello', 'Sky', 'Fly', 'Cool', 'Rhythm']
+
+        // let result = someArray.filter(
+        //   item => !/[aeiou]/i.test(item)
+        // )
+
+        // document.write(result)
+
+         // ================================================================
+
+        //  Задача 5. Дано масив рядків. Вивести ті, у яких є або цифра 1 або цифра 3.
+
+        // let someArray = [1, 3, 'Hello3', '-', 0, 'Cool4', 'abc1']
+
+        // let regExp = /[13]/
+
+        // for (let item of someArray) {
+        //     if (regExp.test(String(item))) {
+        //         document.write(item + '<br>')
+        //     }
+        // }
+
+         // ================================================================
+
+        //  Задача 6. Дано рядок тексту, вивести усі числа, які є у тексті.
+
+        // let someText = 'Hi, my name is X23B, Im 21 year old. My favourite dish is Chicken Nuggets A2.'
+        // let result = someText.match(/\d/g)
+
+        // document.write(`${result}`)
+
+         // ================================================================
+
+        //  Задача 7. Дано рядок тексту. Знайти усі знаки пунктуації, які були використано.
+
+        // let someText = 'Hi, my name is X23B? Im 21 year old! My favourite dish is Chicken Nuggets A2.'
+        // let result = someText.match(/[?!]/g)
+
+        // document.write(`${result}`)
+
+
+         // ================================================================
+
+        //  Задача 8. Дано рядок тексту. Вивести усі складові, які розділені розділовими знаками.
+
+        // let someText = 'Hi, my name is X23B? Im 21 year old! My favourite dish is Chicken Nuggets A2.'
+        // let result = someText.split(/[.!?]/).join('<br>')
+
+        // document.write(`${result}`)
+
+
+         // ================================================================
+
+        //  Задача 9. Дано рядок тексту. Перевірити, чи містить він дату у форматі dd.mm.yyyy (dd- день, mm- місяць, yyyy- рік).
+
+        // let someText = 'My birthday is 12.03.1999'
+
+        // let result = /\b\d{2}\.\d{2}\.\d{4}\b/.test(someText)
+
+        // document.write(`${result}`)
+
+         // ================================================================
+
+        //  Задача 10. Дано рядок тексту. Підрахувати кількість двоцифрових чисел у рядку.
+
+        // let someText = 'Hi, my name is X23B? Im 21 year old! My favourite dish is Chicken Nuggets A2.'
+
+        // let numberSearcher = /\d{2}/g
+
+        // let result = someText.match(numberSearcher)
+        // document.write(`${result}`)
+
+         // ================================================================
+
+        // Задача 11. Визначити чи може бути рядок тексту номером банківської картки (приклад: «4142-3433-2323-3434» ). Знайти усі такі номери (при цьому символи “-” можуть бути, а можуть і не бути, тобто так «4142343323233434».
+
+        // let someText = 'My card number is 4142-3433-2323-343. My sister card number is 2315184820498103'
+
+        // let cardSearcher = /(\d{16} | \d{4}\-\d{4}\-\d{4}\-\d{4\})/g
+        // let result = someText.match(cardSearcher)
+        // document.write(`${result}`)
+
+         // ================================================================
+
+        //  Задача 12. Дано адресу сайту. Визначити, чи є він урядовим (містить домен “gov”, але не обов”язково у кінці). Наприклад: “https://company.gov.ua”
+
+        // let govLink = 'https://company.gov.ua'
+        // if (govLink.toLocaleLowerCase().includes('gov')) {
+        //   alert('Yes!')
+        // }
+        // else {
+        //   alert('No')
+        // }
+
+         // ================================================================
+
+        //  Задача 13. Вибрати усі роки між 2020 та 2049 з отриманого повідомлення
+
+        // let someText = 'Years: 2019, 2020, 2024, 2035, 2049, 2050';
+
+        // let result = someText.match(/20[2-4]\d/g)
+
+        // document.write(result)
+
+         // ================================================================
+
+        //  Задача 14. Дано номер телефону. Перевірити, чи є цей телефон телефоном оператора Киїівстар
+
+        // let someText = 'Number1 : 39284364138, Number2 : 8462548274, Number3 : 0800300466'
+
+        // let result = someText.match(/20[2-4]\d/g)
+
+        // document.write(result)
+
+         // ================================================================
+
+        //  Задача 15. Користувач вводить прізвище та ім’я в одному рядку через пробіл.  Замінити пробіл на дефіс.
+
+        // const userName = prompt('Name')
+        // const changeSymbol = userName.replace(' ', '-')
+        
+        // document.write(changeSymbol)
+
+         // ================================================================
+
+        // Задача 16. Користувач вводить дату у форматі «день.місяць.рік». Отримати рядкове представлення дати у форматі «місяць/рік»
+
+
+        // let userDate = '12.03.2025'
+        // let result = userDate.match(/(\d{2})\.(\d{2})\.(\d{4})/)
+        // let monthYear = `${result[2]}/${result[3]}`
+
+        // console.log(monthYear)
+
+      </script>
+
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
